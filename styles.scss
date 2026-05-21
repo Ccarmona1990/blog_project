@@ -1,0 +1,68 @@
+@import "./scss/_other.scss";
+// Variables
+
+$primary-color: #333;
+$secondary-color: white;
+$accent-color: #007bff;
+$p1: 20px;
+
+html{
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+body{
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+header{
+    background-color: $primary-color;
+    color: $secondary-color;
+    padding: $p1;
+    text-align: center;
+}
+.postsContainer{
+    @include flex-container($jc:center, $fd: column, $p: $p1,
+    $gap: 20px);
+    align-items: center;
+}
+.post{
+    @include flex-container($jc: center, $fd: column, $p: $p1,
+    $w:350px, $m: 10px 0,$bg: $secondary-color);
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    align-items: center;
+    &:hover{
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        transform: translate(5px, -5px);
+        transition: all 0.3s ease;
+        cursor: pointer;
+    }
+    &:nth-child(even):hover{
+        transform: translate(-5px, -5px);
+    }
+    & img{
+        width: 200px;
+    }
+}
+
+footer{
+    @include flex-container($jc: space-between, 
+    $fd: row-reverse, $p: 10px, $c: $secondary-color, 
+    $bg: $primary-color);
+    flex-direction: row-reverse;
+    text-align: center;
+    & p{
+        margin: 0;
+    }
+    & a{
+        transition: color 0.3s ease;
+        color: $secondary-color;
+        text-decoration: none;
+        margin: 0 10px;
+        &:hover{
+            color: aqua;
+        }
+    }
+}

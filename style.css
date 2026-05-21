@@ -1,0 +1,83 @@
+html{
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+/*Centrar un elemento*/
+/*  
+    with: 200px;
+    margin: 0 auto;
+*/
+
+body{
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+.montserrat-font {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+header{
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.postsContainer{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    justify-items: center;
+    gap: 20px;
+    padding: 20px;
+
+}
+.post{
+    background-color: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 20px;
+    width: 250px;
+    margin: 10px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.post:hover{
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transform: translate(5px, -5px);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.post img{
+    width: 200px;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+footer a{
+    transition: color 0.3s ease;
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+
+
+}
+footer a:hover{
+    color: aqua;
+
+}
+footer p{
+    margin: 0;
+}

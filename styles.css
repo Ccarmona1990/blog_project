@@ -1,0 +1,104 @@
+.montserrat-font {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+html {
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #f0f0f0;
+}
+
+header {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.postsContainer {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+  gap: 20px;
+  margin: unset;
+  color: unset;
+  justify-items: unset;
+  width: unset;
+  height: unset;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  background-color: unset;
+  align-items: center;
+}
+
+.post {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+  gap: unset;
+  margin: 10px 0;
+  color: unset;
+  justify-items: unset;
+  width: 350px;
+  height: unset;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  align-items: center;
+}
+.post:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transform: translate(5px, -5px);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.post:nth-child(even):hover {
+  transform: translate(-5px, -5px);
+}
+.post img {
+  width: 200px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+  padding: 10px;
+  gap: unset;
+  margin: unset;
+  color: white;
+  justify-items: unset;
+  width: unset;
+  height: unset;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+  background-color: #333;
+  flex-direction: row-reverse;
+  text-align: center;
+}
+footer p {
+  margin: 0;
+}
+footer a {
+  transition: color 0.3s ease;
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+footer a:hover {
+  color: aqua;
+}/*# sourceMappingURL=styles.css.map */
